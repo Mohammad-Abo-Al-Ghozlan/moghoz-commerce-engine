@@ -1,0 +1,116 @@
+{
+	"version": "2.0.0",
+	"tasks": [
+		{
+			"label": "django seed mock data (sqlite, small)",
+			"type": "shell",
+			"command": "c:/xampp/htdocs/django-ecom/.venv/Scripts/python.exe",
+			"args": [
+				"backend/manage.py",
+				"seed_data",
+				"--profile",
+				"small"
+			],
+			"isBackground": false,
+			"problemMatcher": [],
+			"group": "build"
+		},
+		{
+			"label": "django seed mock data (sqlite, small, reset)",
+			"type": "shell",
+			"command": "c:/xampp/htdocs/django-ecom/.venv/Scripts/python.exe",
+			"args": [
+				"backend/manage.py",
+				"seed_data",
+				"--profile",
+				"small",
+				"--reset"
+			],
+			"isBackground": false,
+			"problemMatcher": [],
+			"group": "build"
+		},
+		{
+			"label": "django migrate (sqlite)",
+			"type": "shell",
+			"command": "c:/xampp/htdocs/django-ecom/.venv/Scripts/python.exe",
+			"args": [
+				"backend/manage.py",
+				"migrate"
+			],
+			"isBackground": false,
+			"problemMatcher": [],
+			"group": "build"
+		},
+		{
+			"label": "django check",
+			"type": "shell",
+			"command": "c:/xampp/htdocs/django-ecom/.venv/Scripts/python.exe",
+			"args": [
+				"backend/manage.py",
+				"check"
+			],
+			"isBackground": false,
+			"problemMatcher": [],
+			"group": "build"
+		},
+		{
+			"label": "pnpm install",
+			"type": "shell",
+			"command": "pnpm",
+			"args": [
+				"install"
+			],
+			"isBackground": false,
+			"problemMatcher": [],
+			"group": "build"
+		},
+		{
+			"label": "npm install",
+			"type": "shell",
+			"command": "npm",
+			"args": [
+				"install"
+			],
+			"isBackground": false,
+			"problemMatcher": [],
+			"group": "build"
+		},
+		{
+			"label": "npm run build",
+			"type": "shell",
+			"command": "npm",
+			"args": [
+				"run",
+				"build"
+			],
+			"isBackground": false,
+			"problemMatcher": [],
+			"group": "build"
+		},
+		{
+			"label": "npm run build (repeat)",
+			"type": "shell",
+			"command": "npm",
+			"args": [
+				"run",
+				"build"
+			],
+			"isBackground": false,
+			"problemMatcher": [],
+			"group": "build"
+		},
+		{
+			"label": "npm run build (after checkout redirect fix)",
+			"type": "shell",
+			"command": "npm",
+			"args": [
+				"run",
+				"build"
+			],
+			"isBackground": false,
+			"problemMatcher": [],
+			"group": "build"
+		}
+	]
+}
